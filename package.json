@@ -29,6 +29,9 @@
     "node": "^22.19.0 || >=24.0.0"
   },
   "license": "MIT",
-  "author": "bigfatfish2026@163.com",
-  "repository": ""
+  "author": "bigfatfish2026 <bigfatfish2026@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bigfatfish2026/dsh-backlog.git"
+  }
 }
