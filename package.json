@@ -33,5 +33,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bigfatfish2026/dsh-backlog.git"
+  },
+  "homepage": "https://github.com/bigfatfish2026/dsh-backlog#readme",
+  "bugs": {
+    "url": "https://github.com/bigfatfish2026/dsh-backlog/issues"
   }
 }
