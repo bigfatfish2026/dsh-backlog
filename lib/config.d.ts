@@ -3,5 +3,5 @@ interface Config {
   /** SQLite 文件路径；目录不存在会递归创建。 */
   dbPath?: string;
 }
-declare const DEFAULT_DB_PATH = "~/.dsh/backlog/backlog.db";
+declare const DEFAULT_DB_PATH: string;
 export { Config, DEFAULT_DB_PATH };

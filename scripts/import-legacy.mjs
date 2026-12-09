@@ -4,9 +4,11 @@
  *
  * 用法：node scripts/import-legacy.mjs [dbPath]
  */
+import { homedir } from 'node:os'
+import { join } from 'node:path'
 import { BacklogStore, newId } from '../lib/store.js'
 
-const dbPath = process.argv[2] ?? '~/.dsh/backlog/backlog.db'
+const dbPath = process.argv[2] ?? join(homedir(), '.dsh', 'backlog', 'backlog.db')
 const createdAt = '2026-11-16T00:00:00.000Z'
 
 const legacy = [
